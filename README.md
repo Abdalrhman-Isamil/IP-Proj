@@ -17,7 +17,7 @@ No frameworks. No backend. No build step.
 
 The whole project in one picture: the visitor enters from one of four points, every page loads only the script it needs, and each script reads from the data layer.
 
-![ZAGBest application flow](assets/flow-diagram.png)
+![ZAGBest application flow](flow-diagram.png)
 
 Two layers, no more:
 
