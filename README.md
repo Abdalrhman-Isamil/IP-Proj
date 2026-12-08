@@ -128,8 +128,7 @@ FCI_web_project-/
 ## Getting started
 
 ```bash
-git clone https://github.com/abdelrhmanzakria62/FCI_web_project-.git
-cd FCI_web_project-
+git clone https://abdalrhman-isamil.github.io/IP-Proj/
 ```
 
 Open `index.html` in your browser, or visit the live site:
