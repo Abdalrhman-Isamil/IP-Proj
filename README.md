@@ -133,7 +133,7 @@ cd FCI_web_project-
 ```
 
 Open `index.html` in your browser, or visit the live site:
-https://abdelrhmanzakria62.github.io/FCI_web_project-/
+[https://abdelrhmanzakria62.github.io/FCI_web_project-/](https://abdalrhman-isamil.github.io/IP-Proj/)
 
 Nothing to install. Nothing to build.
 
