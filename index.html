@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>ZAGBest - Movies and Series</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cinzel+Decorative:wght@700&family=Cormorant+Garamond:wght@400;600&family=Marcellus&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/styling.css">
+</head>
+
+<body>
+
+    <ul class="navbar">
+        <li class="brand"><a href="index.html">ZAGBest</a></li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="watchlist.html" id="watchlist">Watchlist (0)</a></li>
+        <li><a href="login.html">Login</a></li>
+    </ul>
+
+    <h1>Movies and Series</h1>
+
+    <div class="toolbar">
+        <input type="text" id="search" placeholder="Search by title" onkeyup="showCards()">
+        <input type="button" value="All" onclick="showAll()">
+        <input type="button" value="Movies" onclick="showType('movie')">
+        <input type="button" value="Series" onclick="showType('series')">
+        <input type="button" value="عربي" onclick="showLang('ar')">
+        <input type="button" value="أجنبي" onclick="showLang('en')">
+        <select id="genre-select" onchange="showGenre(this.value)">
+            <option value="all">All Genres</option>
+            <option value="action">Action</option>
+            <option value="comedy">Comedy</option>
+            <option value="drama">Drama</option>
+            <option value="horror">Horror</option>
+        </select>
+    </div>
+
+    <div class="cards">
+
+    </div>
+
+    <script src="./js/data.js"></script>
+    <script src="./js/watchlist.js"></script>
+    <script src="./js/index.js"></script>
+    <script src="./js/filters.js"></script>
+</body>
+
+</html>

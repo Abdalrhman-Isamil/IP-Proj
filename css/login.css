@@ -1,0 +1,71 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #141414;
+    color: #eeeeee;
+}
+
+.login-page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.login-box p {
+    color: white;
+}
+
+.login-box input {
+    margin-bottom: 8px;
+    padding: 5px;
+    background-color: #1f1f1f;
+    color: white;
+    border: 1px solid #444444;
+}
+
+.login-box a {
+    color: #e50914;
+}
+
+.login-box input[type="submit"] {
+    background-color: #e50914;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.image-box img {
+    width: 250px;
+}
+
+body {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+h1,
+.card-title,
+.details-title {
+    font-family: 'Cinzel', Georgia, serif;
+}
+
+.navbar .brand a {
+    font-family: 'Cinzel Decorative', Georgia, serif;
+    color: #c9a227;
+}
+
+.navbar li a,
+.watch-btn,
+.details-btn,
+.back-btn,
+input[type="button"],
+input[type="submit"] {
+    font-family: 'Marcellus', Georgia, serif;
+}
