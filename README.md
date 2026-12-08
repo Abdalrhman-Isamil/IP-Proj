@@ -41,41 +41,41 @@ Two layers, no more:
 
 Every title is rendered on the home page from the data layer, with poster, year, type and rating.
 
-![Catalogue](assets/catalogue.png)
+![Catalogue](catalogue.png)
 
 ### Search and filtering
 
 Titles are filtered live as the user types, and by type and genre, without reloading the page.
 
-![Search and filtering](assets/search.png)
+![Search and filtering](search.png)
 
-![Filtering by series](assets/filter-series.png)
+![Filtering by series](filter-series.png)
 
 ### Title details
 
 Each title has its own page built from the query string, with the story, the duration, and a clickable director and cast.
 
-![Title details](assets/details.png)
+![Title details](details.png)
 
 ### Person profiles
 
 Following a director or an actor opens their profile: photo, role, bio and the works they are known for.
 
-![Person profile](assets/person.png)
+![Person profile](person.png)
 
 ### Watchlist
 
 Titles saved by the user are stored in `localStorage` under the key `watchlist`, so the list survives a reload and a return visit. The count is shown in the navigation.
 
-![Watchlist](assets/watchlist.png)
+![Watchlist](watchlist.png)
 
 ### Sign in with validation
 
 The sign-in form is validated entirely on the client.
 
-![Login](assets/login.png)
+![Login](login.png)
 
-![Validation error](assets/login-validation.png)
+![Validation error](login-validation.png)
 
 ---
 
@@ -133,7 +133,7 @@ cd FCI_web_project-
 ```
 
 Open `index.html` in your browser, or visit the live site:
-[https://abdelrhmanzakria62.github.io/FCI_web_project-/](https://abdalrhman-isamil.github.io/IP-Proj/)
+[https://abdalrhman-isamil.github.io/IP-Proj/](https://abdalrhman-isamil.github.io/IP-Proj/)
 
 Nothing to install. Nothing to build.
 
